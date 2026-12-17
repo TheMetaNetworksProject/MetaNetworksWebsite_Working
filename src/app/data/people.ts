@@ -38,7 +38,7 @@ export type UndergradMember = {
 export const teamNodes: TeamNode[] = [
   {
     id: "pi",
-    name: "Dr. [PI Name]",
+    name: "Dr.Phoebe Zarnetske",
     roleTitle: "Principal Investigator · SPaCE Lab",
     roleGroup: "pi",
     focus: "Spatial & community ecology, macro-scale metanetworks",
